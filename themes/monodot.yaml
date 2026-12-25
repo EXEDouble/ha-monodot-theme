@@ -1,0 +1,73 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Ahmed Allouch Beghiel (@itsmedd)
+
+Monodot:
+  # Tipografía
+  primary-font-family: &body "'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif"
+  ha-font-family-body: *body
+  ha-font-family-heading: *body
+  ha-font-family-code: "'Space Mono', ui-monospace, monospace"
+  ha-card-header-font-family: "Doto, 'Space Mono', monospace"
+
+  # Formas
+  ha-card-border-radius: "20px"
+  ha-card-border-width: "1px"
+  ha-card-box-shadow: "none"
+  ha-dialog-border-radius: "24px"
+  ha-card-features-border-radius: "14px"
+  ha-button-border-radius: "9999px"
+
+  # Colores
+  accent-color: &red "#d71921"
+  rgb-accent-color: "215, 25, 33"
+  error-color: *red
+  warning-color: &amber "#f5b82e"
+  success-color: "#5fd16e"
+  info-color: "#8c8c8c"
+  state-light-active-color: *amber
+  state-light-on-color: *amber
+  state-lock-unlocked-color: *red
+  state-alarm_control_panel-triggered-color: *red
+  state-binary_sensor-active-color: *red
+
+  modes:
+    # Modo oscuro
+    dark:
+      primary-color: "#f2f2f2"
+      rgb-primary-color: "242, 242, 242"
+      text-primary-color: "#000000"
+      primary-background-color: "#000000"
+      secondary-background-color: "#0d0d0d"
+      card-background-color: "#111111"
+      ha-card-background: "#111111"
+      ha-card-border-color: "#262626"
+      divider-color: "#262626"
+      primary-text-color: "#f2f2f2"
+      secondary-text-color: "#8c8c8c"
+      disabled-text-color: "#4d4d4d"
+      state-icon-color: "#8c8c8c"
+      state-active-color: "#f2f2f2"
+      state-switch-active-color: "#f2f2f2"
+      state-media_player-active-color: "#f2f2f2"
+      app-header-background-color: "#000000"
+      app-header-text-color: "#f2f2f2"
+      app-header-border-bottom: "1px solid #262626"
+      sidebar-background-color: "#000000"
+      sidebar-text-color: "#8c8c8c"
+      sidebar-icon-color: "#8c8c8c"
+      sidebar-selected-text-color: "#f2f2f2"
+      sidebar-selected-icon-color: "#f2f2f2"
+      sidebar-menu-button-text-color: "#f2f2f2"
+      switch-checked-color: "#f2f2f2"
+      switch-checked-button-color: "#000000"
+      switch-checked-track-color: "#f2f2f2"
+      switch-unchecked-button-color: "#8c8c8c"
+      switch-unchecked-track-color: "#262626"
+      ha-color-form-background: "#161616"
+      mdc-text-field-fill-color: "#161616"
+      input-fill-color: "#161616"
+      code-editor-background-color: "#0d0d0d"
+      markdown-code-background-color: "#161616"
+      table-row-background-color: "#111111"
+      table-row-alternative-background-color: "#0d0d0d"
+      dialog-backdrop-color: "rgba(0, 0, 0, 0.7)"
